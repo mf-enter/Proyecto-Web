@@ -1,0 +1,42 @@
+<!doctype html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Frontend Productos</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div id="app">
+    <h1>Productos (Frontend estático)</h1>
+    <div id="messages"></div>
+    <div id="list"></div>
+
+    <h2>Crear / Actualizar</h2>
+    <form id="form">
+      <input type="hidden" id="id" />
+      <div>
+        <label>Nombre</label>
+        <input id="nombre" required maxlength="100" />
+      </div>
+      <div>
+        <label>Descripcion</label>
+        <input id="descripcion" maxlength="200" />
+      </div>
+      <div>
+        <label>Precio</label>
+        <input id="precio" type="number" step="0.01" required />
+      </div>
+      <div>
+        <label>Stock</label>
+        <input id="stock" type="number" required />
+      </div>
+      <div>
+        <button type="submit">Guardar</button>
+        <button type="button" id="cancel">Cancelar</button>
+      </div>
+    </form>
+  </div>
+  <script src="app.js"></script>
+</body>
+</html>
